@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ecoburbujas | Servicios de Lavandería</title>
+  <style>
+    :root{
+      --brand:#0a7a7a; --brand-2:#0e9e9e; --muted:#eef7f6; --ink:#1e1e1e;
+      --card:#ffffff; --accent:#c0392b; --radius:14px; --shadow:0 6px 18px rgba(0,0,0,.08);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif; color:var(--ink); line-height:1.6; background:#fafafa}
+    a{color:var(--brand)} img{max-width:100%; height:auto; display:block}
+    .nav{position:sticky; top:0; z-index:20; backdrop-filter:blur(6px); background:rgba(255,255,255,.85); border-bottom:1px solid #eee;}
+    .nav .wrap{display:flex; gap:18px; align-items:center; justify-content:space-between; padding:10px 18px}
+    .brand{font-weight:800; letter-spacing:.2px}
+    .menu{display:flex; gap:14px; flex-wrap:wrap}
+    .menu a{padding:8px 10px; text-decoration:none; color:#333; border-radius:10px}
+    .menu a:hover{background:var(--muted)}
+    .hero{display:grid; grid-template-columns: 1.1fr 1.2fr; gap:24px; align-items:center; padding:26px 18px 8px}
+    .badge{display:inline-block; background:var(--muted); color:#055; padding:6px 10px; border-radius:999px; font-size:.9rem}
+    .hero h1{margin:.3rem 0 0; font-size:clamp(28px,3vw,40px)}
+    .card{background:var(--card); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden}
+    .card.pad{padding:18px}
+    .note{background:#e7f6f5; border:1px solid #d6efee; padding:12px 14px; border-radius:12px}
+    .wrap{max-width:1100px; margin:0 auto; padding:6px 16px 40px}
+    .grid-2{display:grid; grid-template-columns: 1fr 1fr; gap:18px}
+    .pill{display:inline-block; font-weight:700; font-size:.92rem; color:#fff; background:var(--brand); padding:6px 10px; border-radius:999px}
+    .kv{display:grid; grid-template-columns: 1fr 1fr; gap:12px}
+    .kv div{background:var(--card); padding:14px; border-radius:12px; box-shadow:var(--shadow)}
+    .values li{margin-bottom:6px}
+    .gallery{display:grid; grid-template-columns: repeat(4, 1fr); gap:12px}
+    figure{background:var(--card); border-radius:12px; overflow:hidden; box-shadow:var(--shadow)}
+    figcaption{padding:10px 12px; font-size:.92rem; border-top:1px solid #eee}
+    .license{display:block; font-size:.82rem; opacity:.75}
+    section{scroll-margin-top:84px; margin-top:30px}
+    section > h2{margin:8px 0 10px; font-size:clamp(22px,2.4vw,28px)}
+    .list{margin:0 0 0 1.1rem}
+    .accent{color:var(--accent)}
+    footer{padding:30px 18px; background:#f4f7f7; border-top:1px solid #e8eeee; font-size:.95rem}
+    .refs{font-size:.9rem}
+    @media (max-width: 920px){
+      .hero{grid-template-columns:1fr}
+      .grid-2{grid-template-columns:1fr}
+      .gallery{grid-template-columns: repeat(2,1fr)}
+    }
+    @media (max-width: 560px){
+      .menu{display:none}
+      .gallery{grid-template-columns: 1fr}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="wrap">
+      <div class="brand">🌿 Ecoburbujas</div>
+      <div class="menu">
+        <a href="#empresa">Empresa</a><a href="#propuesta">Propuesta</a><a href="#servicio">Servicio</a>
+        <a href="#publico">Público objetivo</a><a href="#secciones">Áreas</a><a href="#galeria">Galería</a><a href="#contacto">Contacto</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="wrap hero">
+    <div class="card pad">
+      <span class="badge">Lavandería & Secado</span>
+      <h1>Ecoburbujas: limpieza eficiente, rápida y confiable</h1>
+      <p>Lavado y secado por carga con opción de autoservicio o servicio completo, equipos de alta capacidad y procesos que optimizan agua y energía.</p>
+      <div class="note">
+        <strong>Filosofía:</strong> Cuidamos cada prenda como si fuera nuestra, con equipos de alto rendimiento y procesos responsables con el medio ambiente.
+      </div>
+    </div>
+    <div class="card">
+      <!-- optimizada 1: fachada nocturna -->
+      <img src="optimizada 1.webp" alt="Fachada de lavandería Ecoburbujas de noche">
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <!-- EMPRESA -->
+    <section id="empresa" class="grid-2">
+      <div class="card pad">
+        <span class="pill">1. Nombre</span>
+        <h2>Ecoburbujas</h2>
+        <p class="accent">Propuesta de negocio: Lavandería Ecoburbujas.</p>
+        <p><strong>Ramo:</strong> Servicios de lavandería y secado para público en general y negocios locales.</p>
+      </div>
+      <div class="card pad">
+        <span class="pill">2. Historia</span>
+        <h2>Nuestra historia</h2>
+        <p>Nacimos en 2025 para responder a la creciente demanda de un servicio de lavandería eficiente, accesible y moderno, con foco en innovación, tecnología y atención personalizada.</p>
+      </div>
+    </section>
+
+    <!-- PROPUESTA -->
+    <section id="propuesta" class="grid-2">
+      <div class="card pad">
+        <span class="pill">3. Misión</span>
+        <p>Generar experiencias de limpieza excepcionales mediante un servicio rápido, eficiente y confiable, cuidando las prendas y optimizando el tiempo de nuestros clientes.</p>
+        <span class="pill" style="margin-top:10px; background:var(--brand-2)">4. Visión</span>
+        <p>Ser la lavandería de referencia en el estado, reconocida por innovación, calidad y cercanía; con un modelo replicable en distintas ciudades.</p>
+      </div>
+      <div class="card pad">
+        <span class="pill">5. Valores</span>
+        <ul class="values">
+          <li><strong>Calidad:</strong> Máximo cuidado en cada prenda.</li>
+          <li><strong>Responsabilidad:</strong> Uso eficiente de agua y energía.</li>
+          <li><strong>Innovación:</strong> Tecnología de última generación.</li>
+          <li><strong>Compromiso:</strong> Puntualidad y servicio excepcional.</li>
+          <li><strong>Confianza:</strong> Transparencia en precios y procesos.</li>
+        </ul>
+        <p style="margin:.4rem 0 0" class="note">Creemos que la ropa de nuestros clientes merece el mismo cuidado que la nuestra.</p>
+      </div>
+    </section>
+
+    <!-- SERVICIO -->
+    <section id="servicio" class="grid-2">
+      <div class="card pad">
+        <span class="pill">8. Nombre del servicio</span>
+        <h2>Lavandería y secado Ecoburbujas</h2>
+        <span class="pill" style="margin-top:10px">9. Descripción</span>
+        <p>Lavado y secado por carga, en autoservicio o servicio completo. Aceptamos ropa cotidiana, prendas delicadas y artículos voluminosos (cobertores, edredones). Equipos de alta capacidad con optimización de recursos.</p>
+      </div>
+      <div class="card pad">
+        <div class="kv">
+          <div>
+            <!-- optimizada 2: cliente usando lavadora -->
+            <img src="optimizada 2.webp" alt="Cliente acomodando ropa en lavadora de autoservicio">
+            <small>Experiencia de autoservicio.</small>
+          </div>
+          <div>
+            <!-- optimizada 3: secadoras industriales -->
+            <img src="optimizada 3.webp" alt="Fila de secadoras industriales en lavandería">
+            <small>Capacidad y eficiencia.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PÚBLICO OBJETIVO -->
+    <section id="publico" class="grid-2">
+      <div class="card pad">
+        <span class="pill">10. Público objetivo</span>
+        <ul class="list">
+          <li>Familias urbanas y suburbanas.</li>
+          <li>Jóvenes universitarios y profesionistas que valoran su tiempo.</li>
+          <li>Comercios con lavado frecuente (restaurantes, gimnasios, hoteles pequeños).</li>
+          <li>Edad: 20–60 años; ingresos medios a medios-altos.</li>
+        </ul>
+        <p>Comunicación visual cercana, moderna y confiable.</p>
+      </div>
+      <div class="card pad">
+        <!-- optimizada 4: cliente joven con canasta -->
+        <img src="optimizada 4.webp" alt="Cliente joven en lavandería con canasta de ropa">
+      </div>
+    </section>
+
+    <!-- SECCIONES DEL SERVICIO -->
+    <section id="secciones" class="grid-2">
+      <div class="card pad">
+        <span class="pill">11. Áreas del servicio</span>
+        <ul class="list">
+          <li>Área de recepción y entrega.</li>
+          <li>Zona de autoservicio con lavadoras y secadoras.</li>
+          <li>Espacio de espera con Wi-Fi y dispensadores.</li>
+          <li>Área técnica y de mantenimiento.</li>
+        </ul>
+        <p>Procesos claros de ingreso, lavado/secado y entrega final.</p>
+      </div>
+      <div class="card pad">
+        <div class="kv">
+          <div>
+            <!-- optimizada 5: plancha -->
+            <img src="optimizada 5.webp" alt="Plancha blanca sobre mesa de planchar">
+            <small>Servicio adicional de planchado.</small>
+          </div>
+          <div>
+            <!-- optimizada 6: camisas colgadas -->
+            <img src="optimizada 6.webp" alt="Camisas blancas colgadas en ganchos">
+            <small>Resultados impecables.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA DE 10 IMÁGENES -->
+    <section id="galeria">
+      <h2>Galería</h2>
+      <div class="gallery">
+        <figure>
+          <img src="optimizada 1.webp" alt="Fachada de lavandería de noche">
+          <figcaption>Fachada / Portada</figcaption>
+        </figure>
+        <figure>
+          <img src="optimizada 2.webp" alt="Cliente usando lavadora de autoservicio">
+          <figcaption>Autoservicio</figcaption>
+        </figure>
+        <figure>
+          <img src="optimizada 3.webp" alt="Secadoras industriales">
+          <figcaption>Equipos</figcaption>
+        </figure>
+        <figure>
+          <img src="optimizada 4.webp" alt="Cliente joven con auriculares en lavandería">
+          <figcaption>Ambiente</figcaption>
+        </figure>
+        <figure>
+          <img src="optimizada 5.webp" alt="Plancha sobre mesa de planchar">
+          <figcaption>Planchado</figcaption>
+        </figure>
+        <figure>
+          <img src="optimizada 6.webp" alt="Camisas blancas colgadas">
+          <figcaption>Calidad del acabado</figcaption>
+        </figure>
+        <figure>
+          <!-- optimizada 7: vertiendo suavizante -->
+          <img src="optimizada 7.jpg" alt="Vertiendo suavizante en lavadora">
+          <figcaption>Productos y cuidado</figcaption>
+        </figure>
+        <figure>
+          <!-- optimizada 8: ropa doblada -->
+          <img src="optimizada 8.jpg" alt="Persona cargando ropa doblada">
+          <figcaption>Entrega / Orden</figcaption>
+        </figure>
+        <figure>
+          <!-- optimizada 9: ropa en lavadora -->
+          <img src="optimizada 9.webp" alt="Ropa en lavadora de carga frontal">
+          <figcaption>Proceso real</figcaption>
+        </figure>
+        <figure>
+          <!-- optimizada 10: pinzas -->
+          <img src="optimizada 10.webp" alt="Pinzas de ropa en tendedero">
+          <figcaption>Tradición / Natural</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="grid-2">
+      <div class="card pad">
+        <h2>Contáctanos</h2>
+        <p><strong>Horario:</strong> Lun–Sáb 8:00–20:00</p>
+        <p><strong>Tel.:</strong> (+52) 3334877894</p>
+        <p><strong>Dirección:</strong> La Piedad Michoacan, MX</p>
+      </div>
+      <div class="card pad">
+        <h2>¿Por qué Ecoburbujas?</h2>
+        <ul class="list">
+          <li>Rapidez y confiabilidad.</li>
+          <li>Autoservicio y servicio completo.</li>
+          <li>Ahorro de agua y energía.</li>
+          <li>Atención cercana y transparente.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p><strong>Imágenes optimizadas:</strong> Fotos en formatos WebP y JPG para mejor equilibrio entre calidad y peso, pensadas para carga rápida en dispositivos móviles y escritorio.</p>
+      <p style="opacity:.7">© Ecoburbujas · 2025</p>
+    </div>
+  </footer>
+
+</body>
+</html>
